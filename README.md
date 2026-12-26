@@ -66,7 +66,7 @@ Los estudiantes aprenden directamente las herramientas y técnicas que usarán e
 - 📜 [Política de uso de IA](docs/uso-de-ia.md): qué se declara, cómo se cita y cómo afecta la evaluación.
 - 📝 [Plantilla `USO-IA.md`](docs/plantillas/USO-IA.md): cópiala en cada entrega.
 
-Este material se elaboró con asistencia de IA generativa. El autor del bootcamp responde por su contenido.
+Este material se elaboró con asistencia de IA generativa. El historial de commits registra la participación de Claude (Anthropic). El autor del bootcamp responde por su contenido.
 <!-- uso-ia:fin -->
 
 ---
