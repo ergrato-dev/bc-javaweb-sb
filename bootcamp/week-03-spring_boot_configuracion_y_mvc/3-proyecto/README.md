@@ -1,5 +1,11 @@
 # Proyecto Semana 03 — API REST de Catálogo de Productos
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Descripción
 
 Construye una API REST funcional para gestión de un catálogo de productos. Esta semana el almacenamiento es en memoria (sin BD todavía); el foco está en los endpoints REST, códigos HTTP correctos y la configuración de Spring Boot.

@@ -1,5 +1,11 @@
 # Proyecto Semana 04 — API de Gestión de Empleados con Validación y Swagger
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Descripción
 
 Construye una API REST para gestionar empleados aplicando validación completa con Jakarta Bean Validation, manejo global de errores con `@ControllerAdvice` y documentación automática con SpringDoc OpenAPI.

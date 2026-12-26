@@ -1,5 +1,11 @@
 # 🏦 Proyecto Semana 09 — Banking API Hexagonal
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Construir una API bancaria aplicando **arquitectura hexagonal (Ports & Adapters)**: dominio puro sin frameworks, puertos como interfaces, y adaptadores de infraestructura.

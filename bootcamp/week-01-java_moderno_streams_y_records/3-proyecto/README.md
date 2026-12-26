@@ -1,5 +1,11 @@
 # Proyecto Semana 01 — Procesador de Datos con Java Moderno
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Descripción
 
 Construye una utillería de procesamiento de datos que demuestre el uso idiomático de Java 21: Streams API, Records, Optional y switch expressions. No hay Spring esta semana — solo Java puro.

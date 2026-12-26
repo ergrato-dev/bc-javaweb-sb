@@ -1,5 +1,11 @@
 # Proyecto Semana 15 — Blog API Production-Ready
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Dockerizar y configurar CI/CD para una **Blog API** completa, lista para despliegue en Railway/Fly.io/Render o cualquier plataforma cloud que soporte Docker.

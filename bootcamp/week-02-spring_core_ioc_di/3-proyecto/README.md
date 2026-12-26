@@ -1,5 +1,11 @@
 # Proyecto Semana 02 — Library Catalog con IoC/DI
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Descripción
 
 Completa un catálogo de biblioteca implementando la lógica de negocio del `BookService` y `BookRepository`. El container IoC de Spring gestiona todos los beans y sus dependencias.

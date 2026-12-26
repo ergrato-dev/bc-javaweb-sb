@@ -1,5 +1,11 @@
 # Proyecto Semana 13 — Inventory API con Testcontainers
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Escribir tests de integración reales usando **Testcontainers + PostgreSQL** para una API de inventario ya implementada, aplicando los tres tipos de test: repositorio (`@DataJpaTest`), servicio (Mockito) y full HTTP (`@SpringBootTest`).

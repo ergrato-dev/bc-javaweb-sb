@@ -1,5 +1,11 @@
 # Proyecto Semana 06 — API de Blog con Relaciones JPA
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Construir una API REST para un blog que modela relaciones entre `Author`, `Post`, `Comment` y `Tag`, aplicando transacciones correctas y auditoría automática.

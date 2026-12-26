@@ -1,5 +1,11 @@
 # 🛒 Proyecto Semana 08 — Orders API
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Construir una API REST de gestión de órdenes e-commerce aplicando **arquitectura en capas completa**: Controller → Service → Repository con DTOs, MapStruct, Flyway y Swagger.

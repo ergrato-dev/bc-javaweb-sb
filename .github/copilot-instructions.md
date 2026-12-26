@@ -778,3 +778,11 @@ Cuando crees contenido para una nueva semana:
 - **Scope:** Solo backend. NO generar código de frontend (HTML, CSS, JavaScript, JSP, Thymeleaf views). Este bootcamp produce APIs que serán consumidas por el bootcamp de React en el Proyecto Integrador.
 
 _Última actualización: Marzo 2026 — Versión: 1.0_
+
+<!-- uso-ia:inicio -->
+## Uso de IA e integridad académica
+
+- Toda semana nueva lleva el aviso de uso de IA en el proyecto y en la rúbrica, antes del primer `##`.
+  Copia el bloque `uso-ia` de una semana existente y ajusta los enlaces.
+- La norma está en `docs/uso-de-ia.md`. No la contradigas en enunciados ni rúbricas.
+<!-- uso-ia:fin -->
